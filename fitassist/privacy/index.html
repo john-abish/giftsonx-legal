@@ -38,7 +38,7 @@
 <p class="meta">
   Publisher: John Abish (sole proprietor), Ontario, Canada · Contact:
   <a href="mailto:support@giftsonx.com">support@giftsonx.com</a><br>
-  Version: 2026-12-05 · Last updated: December 5, 2026 · Replaces the version dated October 24, 2026
+  Version: 2026-12-08 · Last updated: December 8, 2026 · Replaces the version dated December 5, 2026
 </p>
 
 <div class="summary">
@@ -46,7 +46,7 @@
   <ul>
     <li>Fit Assist collects the health and fitness information you give it — including the photos you take for a body scan or a meal scan — in order to build and adapt your plan, and nothing more.</li>
     <li><strong>Photos are analyzed and immediately discarded.</strong> We never store your body-scan or meal photos on our servers; only the numbers derived from them are kept.</li>
-    <li>Body-scan measurements are <strong>estimates</strong> produced by software that is still being calibrated — not medical measurements.</li>
+    <li>Body-scan measurements are <strong>estimates</strong> produced by software, and they are not medical measurements.</li>
     <li>We never sell your data, never share it for advertising, and run no advertising or third-party analytics SDKs in the app.</li>
     <li>Payments are handled entirely by Google Play or Apple's App Store — we never see your card details.</li>
     <li>Reading your weight from Health Connect is optional and off by default.</li>
@@ -56,10 +56,9 @@
 </div>
 
 <div class="changes">
-  <strong>What changed in this version.</strong> Section 3 now describes body-scan measurements
-  simply as estimates produced by software. Each one is still shown with its range, and they are
-  still not medical measurements. Nothing about what we collect, why, or who else receives it has
-  changed.
+  <strong>What changed in this version.</strong> Wording only: the summary, section 3, section 11
+  and section 13 say the same things in plainer words. Nothing about what we collect, why, how long
+  we keep it, or who else receives it has changed.
 </div>
 
 <h2>1. Who we are</h2>
@@ -134,7 +133,7 @@ billing details</strong> — Google or Apple is the merchant of record.</p>
 <h2 id="body-scan">3. The body scan</h2>
 <p>The body scan estimates tape-style body measurements — neck, chest, waist, hips, thighs, arms
 and similar sites — and builds a 3D model of your body shape, from two photos and your height
-(plus your most recent logged weight, if it is recent). Here is the full picture.</p>
+(plus your most recent logged weight, if it is recent).</p>
 
 <h3>Your consent</h3>
 <p>Before your first scan the app shows a dedicated consent screen explaining what the scan looks
@@ -168,7 +167,7 @@ not itself stored.</p>
 recognition and builds no biometric template. Your 3D model is a generic body shape fitted to
 your measurements, not a likeness of you.</p>
 
-<h3>What the numbers are — and are not</h3>
+<h3>What the numbers mean</h3>
 <p>Measurements are <strong>estimates produced by software</strong>.
 Every measurement has an uncertainty range, and the app shows it — as a shaded band or a ± figure —
 wherever it lists your measurements in full. At some sites the typical difference from a real tape
@@ -331,7 +330,7 @@ this policy is your notice of processing outside Canada.</p>
 </table>
 </div>
 
-<h2>11. Your rights, and what deletion actually does</h2>
+<h2>11. Your rights and account deletion</h2>
 <p>Depending on where you live, you have rights to access, correct, export, and delete your
 personal information, to object to or restrict certain processing, to withdraw consent, and
 to complain to your privacy regulator (in Canada, the Office of the Privacy Commissioner of
@@ -341,13 +340,12 @@ CPPA). To exercise any of these rights, email
 You can request a copy of your data by email; we provide it in a portable electronic format.</p>
 <p><strong>Deleting one body scan</strong> (in the app, from the scan itself) permanently erases
 that scan's measurements, model and fingerprints.</p>
-<p><strong>What account deletion actually does.</strong> When you delete your account (in the app:
+<p><strong>What account deletion does.</strong> When you delete your account (in the app:
 your profile → Account → Delete account, or Delete account on the screen the app opens on when you
 have no subscription, or via our <a href="../delete/">deletion page</a>), we
 immediately and permanently erase everything that identifies you — your email address, your
 sign-in identity, your device identifier, and the link between your account and your
-subscription — <strong>and every body scan, onboarding scan preview, and body target</strong>,
-because a measurement series should not outlive the person it describes, even anonymously. Some
+subscription — <strong>and every body scan, onboarding scan preview, and body target</strong>. Some
 other records — the weights you logged, the plans we generated, the food and portion lists from
 meal scans, and our safety-screening audit trail — are held in a tamper-evident, append-only store
 that we cannot edit after the fact; this is a deliberate safety and integrity design and, for the
@@ -366,10 +364,10 @@ personal information from minors; if we learn that we have, we will delete it.</
 <p>All data is encrypted in transit (HTTPS). Your sign-in token is stored on your device in
 the platform's secure storage. Server credentials and secrets are kept in a secrets manager,
 never in source code. Photos are never written to disk, to a database, to logs, or to error
-reports — the analysis path is designed so there is nothing to breach. Safety-critical records are
+reports. Safety-critical records are
 protected by database-level append-only enforcement, and account deletion uses a
 cryptographic-shredding design so identifier removal is immediate and irreversible. No system is
-perfectly secure, and we do not claim to be unbreachable — but we designed for containment.</p>
+perfectly secure.</p>
 
 <h2>14. Regional notes</h2>
 <p><strong>Canada (PIPEDA):</strong> John Abish is the individual accountable for compliance;
@@ -394,7 +392,7 @@ applies to you.</p>
 <a href="mailto:support@giftsonx.com">support@giftsonx.com</a></p>
 
 <footer>
-  Fit Assist · <a href="../terms/">Terms of Use</a> · <a href="../delete/">Data &amp; account deletion</a> · Version: 2026-12-05
+  Fit Assist · <a href="../terms/">Terms of Use</a> · <a href="../delete/">Data &amp; account deletion</a> · Version: 2026-12-08
 </footer>
 
 </body>
